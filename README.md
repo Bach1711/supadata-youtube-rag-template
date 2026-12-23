@@ -1,5 +1,7 @@
 # YouTube Transcript to RAG Starter Template (Supadata Python SDK)
 
+<a href="https://supadata.ai/r/GPCXMCFD" rel="sponsored" target="_blank"><img src="https://supadata.ai/badge/powered-by-supadata-light.svg" alt="Powered by Supadata" width="232" height="54" /></a>
+
 A clean, production-ready Python starter template that extracts YouTube transcripts using the official [Supadata Python SDK](https://supadata.ai/r/GPCXMCFD) and splits them into overlapping JSON chunks ready for LLMs and vector databases.
 
 ## Features
